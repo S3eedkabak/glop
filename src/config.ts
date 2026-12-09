@@ -8,7 +8,7 @@ export interface Chapter {
 const choices=(...labels:string[])=>labels.map(label=>({label}));
 
 export const experience={
-  title:'Floraison', subtitle:'An interactive botanical experience', recipient:'',
+  title:'For you', subtitle:'An interactive botanical experience', recipient:'',
   opening:'Choose an answer and let your garden grow.',
   finale:['Something beautiful,','grown for you.'] as [string,string],
   finalMessage:'Some things are worth growing slowly.',
